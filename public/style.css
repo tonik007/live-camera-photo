@@ -1,0 +1,23 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #f0f0f0;
+}
+video {
+  width: 80%;
+  max-width: 600px;
+  border: 3px solid #333;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+}
+.gallery img {
+  border: 2px solid #555;
+  border-radius: 6px;
+}

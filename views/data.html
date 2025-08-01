@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Captured Images</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>📁 সেভ হওয়া ছবি</h1>
+  <div class="gallery">
+    <% if (files.length === 0) { %>
+      <p>No images captured yet.</p>
+    <% } else { %>
+      <% files.forEach(file => { %>
+        <img src="/captured/<%= file %>" width="200" />
+      <% }); %>
+    <% } %>
+  </div>
+</body>
+</html>
